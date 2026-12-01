@@ -108,3 +108,12 @@ All code is licensed under the [MPLv2 License][7].
 [15]: https://syncthing.net/
 [16]: https://github.com/syncthing/syncthing/blob/main/README-Docker.md
 [17]: https://github.com/syncthing/docs
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [syncthing/syncthing](https://github.com/syncthing/syncthing), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: Mozilla Public License 2.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/syncthing/syncthing
